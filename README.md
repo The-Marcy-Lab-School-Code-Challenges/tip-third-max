@@ -1,4 +1,4 @@
-# **Code Challenge:** `findMax`
+# **Code Challenge:** `thirdMax`
 
 **Instructions**
 
@@ -10,19 +10,42 @@
 
 ---
 
-## index.js
+## Problem
 
-Problem Description
+Given an integer array `nums`, return *the **third distinct maximum** number in this array. If the third maximum does not exist, return the **maximum** number*.
 
-Write a function named `findMax` that takes an array of numbers (`numbers`) as input and returns **the largest number in the array.**
+**Example 1:**
 
-```jsx
-findMax([3, 7, 2, 9, 1]);
-// → 9
+```
+Input: nums = [3,2,1]
+Output: 1
+Explanation:
+The first distinct maximum is 3.
+The second distinct maximum is 2.
+The third distinct maximum is 1.
 
-findMax([15, 4, 22, 8]);
-// → 22
+```
 
-findMax([-5, -2, -10, -1]);
-// → -1
+**Example 2:**
+
+```
+Input: nums = [1,2]
+Output: 2
+Explanation:
+The first distinct maximum is 2.
+The second distinct maximum is 1.
+The third distinct maximum does not exist, so the maximum (2) is returned instead.
+
+```
+
+**Example 3:**
+
+```
+Input: nums = [2,2,3,1]
+Output: 1
+Explanation:
+The first distinct maximum is 3.
+The second distinct maximum is 2 (both 2's are counted together since they have the same value).
+The third distinct maximum is 1.
+
 ```
